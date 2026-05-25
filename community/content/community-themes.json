@@ -527,5 +527,11 @@
     "backgroundColor": "oklch(20.0% 0.040 350.0 / 1)",
     "mainColor": "oklch(80.0% 0.150 15.0 / 1)",
     "secondaryColor": "oklch(68.0% 0.110 320.0 / 1)"
-  }
+  },
+  {
+  "japanese": "井の中の蛙大海を知らず",
+  "romaji": "I no naka no kawazu taikai wo shirazu",
+  "english": "A frog in a well does not know the great sea",
+  "meaning": "Limited experience limits perspective"
+ }
 ]
